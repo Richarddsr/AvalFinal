@@ -1,0 +1,1 @@
+# professor, sinto muito, estou muito cansado para fazer o resto, a sala está quente e não estou me sentindo bem para fazer um trabalho tão braçal e repetitivo.
